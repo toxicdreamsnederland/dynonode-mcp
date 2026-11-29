@@ -1,0 +1,28 @@
+{
+  "name": "dynonode-mcp",
+  "version": "1.1.0",
+  "description": "Zero-install Remote Streamable-HTTP MCP Server & CLI for DynoNode (Site Readiness, LLM Token FinOps, EU 2026 Compliance & Agentic Stripe Checkout).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://www.dynonode.com/ai/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toxicdreamsnederland/dynonode-mcp.git"
+  },
+  "bin": {
+    "dynonode-mcp": "./bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "agentic-commerce",
+    "stripe",
+    "llms-txt",
+    "finops",
+    "wcag",
+    "eu-ai-act"
+  ]
+}
