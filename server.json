@@ -1,23 +1,15 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.toxicdreamsnederland/dynonode-mcp",
-  "title": "DynoNode Commerce, Site Readiness & FinOps MCP",
-  "description": "Stateless Streamable-HTTP MCP server exposing 6 deterministic tools: scan_site_readiness, estimate_llm_agent_cost, verify_withdrawal_compliance, get_dynonode_catalog, recommend_dynonode_solution, and get_instant_checkout_link.",
-  "websiteUrl": "https://www.dynonode.com/ai/",
+  "title": "DynoNode Global Compliance, FinOps & PostgreSQL MCP",
+  "description": "8 deterministic MCP tools: WCAG 2.2 AA & ADA DOM audit, EU AI Act classification, LLM FinOps calcula",
+  "websiteUrl": "https://mcp.dynonode.com",
   "repository": {
     "url": "https://github.com/toxicdreamsnederland/dynonode-mcp",
     "source": "github"
   },
-  "version": "1.1.0",
+  "version": "6.0.0",
   "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://www.dynonode.com/mcp"
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://www.dynonode.nl/mcp"
-    },
     {
       "type": "streamable-http",
       "url": "https://pay.dynonode.com/mcp"
