@@ -1,6 +1,6 @@
 {
   "name": "dynonode-mcp",
-  "version": "1.1.0",
+  "version": "6.1.0",
   "description": "Zero-install Remote Streamable-HTTP MCP Server & CLI for DynoNode (Site Readiness, LLM Token FinOps, EU 2026 Compliance & Agentic Stripe Checkout).",
   "type": "module",
   "license": "MIT",
